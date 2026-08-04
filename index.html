@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Plano de Aquisição B2B — Tapetes Júnior</title>
+<meta name="description" content="Estratégia de Meta Ads para captar revendedores, sellers de marketplace e personalizadores — Tapetes Júnior.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%23b04a2f'/><rect x='22' y='30' width='56' height='40' rx='5' fill='white'/><rect x='30' y='38' width='40' height='6' rx='3' fill='%23b04a2f'/><rect x='30' y='48' width='40' height='6' rx='3' fill='%23b04a2f'/><rect x='30' y='58' width='40' height='6' rx='3' fill='%23b04a2f'/></svg>">
+<style>
+  :root{
+    --ink:#1c1410;--ink-2:#2e211a;--terra:#a8442a;--terra-mid:#c65a37;--terra-br:#e07a4f;
+    --sand:#fbf6f1;--sand-2:#f5ece3;--line-w:#ecdfd3;
+    --text:#4a3f38;--muted:#8a7a6e;--line:#eae3dc;--white:#fff;--bg:#f2ede7;
+    --ok:#3f7d4e;--warn:#c0392b;--r:12px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.65;-webkit-font-smoothing:antialiased}
+  .sheet{max-width:920px;margin:32px auto;background:var(--white);border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:0 12px 44px -22px rgba(28,20,16,.4)}
+  .pad{padding:0 clamp(22px,5.2vw,60px)}
+
+  /* HERO */
+  header.hero{background:linear-gradient(155deg,var(--ink) 0%,var(--ink-2) 52%,var(--terra) 135%);color:#fff;padding:60px clamp(22px,5.2vw,60px) 54px;position:relative;overflow:hidden}
+  header.hero::after{content:"";position:absolute;right:-90px;top:-90px;width:300px;height:300px;border-radius:50%;background:rgba(255,255,255,.05)}
+  .weave{position:absolute;left:0;right:0;bottom:0;height:8px;background:repeating-linear-gradient(90deg,var(--terra-br) 0 18px,rgba(255,255,255,.15) 18px 24px)}
+  .kicker{position:relative;z-index:1;font-size:.78rem;font-weight:700;letter-spacing:1.6px;text-transform:uppercase;color:var(--terra-br);margin-bottom:12px}
+  h1{font-size:clamp(1.9rem,4.8vw,2.9rem);line-height:1.12;font-weight:800;letter-spacing:-.6px;margin-bottom:16px;color:#fff;position:relative;z-index:1}
+  .subtitle{font-size:1.06rem;color:#e2d5cb;max-width:640px;position:relative;z-index:1}
+  .meta-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px;position:relative;z-index:1}
+  .pill{display:inline-flex;align-items:center;gap:7px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);padding:8px 14px;border-radius:9px;font-size:.85rem;color:#f4ece6}
+  .pill b{color:#fff;font-weight:700}
+
+  section{padding:42px 0}
+  section + section{border-top:1px solid var(--line)}
+  .eyebrow{font-size:.73rem;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:var(--terra-mid);margin-bottom:10px}
+  h2{font-size:1.52rem;font-weight:700;letter-spacing:-.3px;margin-bottom:12px;color:var(--ink);line-height:1.25}
+  p.lead{color:var(--text);font-size:1.02rem}
+  p.lead b,strong{color:var(--ink)}
+  .hl{color:var(--terra-mid);font-weight:700}
+
+  /* GRID DE CARDS GENÉRICO */
+  .g2{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:18px}
+  .g3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:18px}
+  .g4{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:18px}
+
+  .fact{background:var(--sand);border:1px solid var(--line-w);border-radius:12px;padding:20px 16px;text-align:center}
+  .fact .n{font-size:1.45rem;font-weight:800;color:var(--terra);letter-spacing:-.5px}
+  .fact .l{font-size:.8rem;color:var(--text);margin-top:5px;line-height:1.4}
+
+  .d{background:var(--sand);border:1px solid var(--line-w);border-radius:12px;padding:18px 20px}
+  .d .ic{font-size:1.3rem}
+  .d h4{font-size:.96rem;color:var(--ink);margin:6px 0 5px}
+  .d p{font-size:.88rem;color:var(--text)}
+
+  /* CONCEITO CENTRAL */
+  .concept{background:linear-gradient(155deg,var(--ink),var(--ink-2));color:#fff;border-radius:16px;padding:32px clamp(20px,4vw,36px);margin-top:18px}
+  .concept .quote{font-size:1.2rem;font-weight:700;color:#fff;line-height:1.4}
+  .concept p{color:#d6c8bd;font-size:.97rem;max-width:700px;margin-top:14px}
+  .concept p b{color:var(--terra-br)}
+  .chain{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:22px}
+  .chain .node{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:10px;padding:12px 16px;font-size:.86rem;color:#e8ddd4;text-align:center;flex:1;min-width:120px}
+  .chain .node b{display:block;color:#fff;font-size:.92rem;margin-bottom:2px}
+  .chain .node.target{background:var(--terra);border-color:var(--terra-br)}
+  .chain .node.target b{color:#fff}
+  .chain .node.target small{color:#ffd9c8;font-size:.7rem;text-transform:uppercase;letter-spacing:1px;display:block;margin-top:4px;font-weight:700}
+  .chain .arw{color:#8a7264;font-weight:700;flex:none}
+
+  /* PERFIS */
+  .persona{border:1px solid var(--line);border-left:4px solid var(--terra-mid);border-radius:12px;padding:20px 22px;background:#fff}
+  .persona .tag{font-size:.68rem;font-weight:700;letter-spacing:1.2px;text-transform:uppercase;color:var(--terra-mid)}
+  .persona h4{font-size:1.02rem;color:var(--ink);margin:5px 0 8px}
+  .persona p{font-size:.9rem;color:var(--text)}
+  .persona .pain{margin-top:10px;font-size:.84rem;color:var(--muted);border-top:1px dashed var(--line);padding-top:9px}
+  .persona .pain b{color:var(--ink)}
+
+  /* PANORAMA */
+  .col{border-radius:12px;padding:22px}
+  .atual{background:#fbf0ee;border:1px solid #f2d9d3}
+  .ideal{background:var(--sand);border:1px solid var(--line-w)}
+  .col h4{font-size:1rem;margin-bottom:12px;display:flex;align-items:center;gap:8px;color:var(--ink)}
+  .col ul{list-style:none;display:grid;gap:10px}
+  .col ul li{display:flex;gap:9px;font-size:.91rem;color:var(--text)}
+  .atual li::before{content:"✕";color:var(--warn);font-weight:800;flex:none}
+  .ideal li::before{content:"✓";color:var(--ok);font-weight:800;flex:none}
+
+  .card{border:1px solid var(--line);border-radius:12px;padding:22px 24px;background:#fff}
+  .card.bad{border-top:3px solid var(--warn)}
+  .card.good{border-top:3px solid var(--ok)}
+  .card h4{font-size:1rem;margin-bottom:12px;color:var(--ink);display:flex;gap:8px;align-items:center}
+  .card ul{list-style:none;display:grid;gap:10px}
+  .card ul li{display:flex;gap:9px;font-size:.92rem;color:var(--text)}
+  .card.bad ul li::before{content:"✕";color:var(--warn);font-weight:800;flex:none}
+  .card.good ul li::before{content:"✓";color:var(--ok);font-weight:800;flex:none}
+
+  .callout{background:var(--sand);border:1px solid var(--line-w);border-left:4px solid var(--terra-mid);border-radius:10px;padding:20px 22px;margin-top:20px}
+  .callout h3{font-size:1.02rem;margin-bottom:5px;color:var(--ink)}
+  .callout p{color:var(--text);font-size:.94rem}
+
+  /* CAMADAS DE PÚBLICO */
+  .layer{display:flex;gap:16px;align-items:flex-start;padding:18px 0;border-bottom:1px solid var(--line)}
+  .layer:last-child{border-bottom:none}
+  .layer .num{flex:none;width:34px;height:34px;border-radius:9px;background:linear-gradient(155deg,var(--ink),var(--terra));color:#fff;display:grid;place-items:center;font-size:.9rem;font-weight:800}
+  .layer .body h4{font-size:1rem;color:var(--ink);margin-bottom:4px}
+  .layer .body p{font-size:.91rem;color:var(--text)}
+  .layer .body .ex{margin-top:8px;font-size:.82rem;color:var(--muted);background:var(--sand);border:1px solid var(--line-w);border-radius:8px;padding:9px 12px}
+  .layer .body .ex b{color:var(--ink)}
+
+  /* CRIATIVOS */
+  .cr{border:1px solid var(--line);border-radius:12px;padding:18px 20px;background:#fff}
+  .cr .ic{font-size:1.4rem}
+  .cr h4{font-size:.95rem;color:var(--ink);margin:7px 0 5px}
+  .cr p{font-size:.86rem;color:var(--text)}
+  .cr .hook{margin-top:9px;font-size:.83rem;color:var(--terra);font-weight:600;font-style:italic;border-top:1px dashed var(--line);padding-top:8px}
+
+  /* FUNIL */
+  .funnel{display:grid;gap:10px;margin-top:18px}
+  .fstep{display:flex;gap:14px;align-items:flex-start;background:var(--sand);border:1px solid var(--line-w);border-radius:11px;padding:16px 18px}
+  .fstep .b{flex:none;width:28px;height:28px;border-radius:50%;background:var(--terra-mid);color:#fff;display:grid;place-items:center;font-size:.8rem;font-weight:700}
+  .fstep h4{font-size:.96rem;color:var(--ink);margin-bottom:3px}
+  .fstep p{font-size:.88rem;color:var(--text)}
+
+  /* MÉTRICAS */
+  .mtable{width:100%;border-collapse:collapse;margin-top:18px;font-size:.91rem}
+  .mtable th{text-align:left;font-size:.72rem;text-transform:uppercase;letter-spacing:1.2px;color:var(--muted);padding:10px 12px;border-bottom:2px solid var(--line)}
+  .mtable td{padding:13px 12px;border-bottom:1px solid var(--line);color:var(--text);vertical-align:top}
+  .mtable td:first-child{color:var(--ink);font-weight:600;width:34%}
+  .mtable tr:last-child td{border-bottom:none}
+  .mwrap{overflow-x:auto}
+
+  /* ESCOPO */
+  .sc{border:1px solid var(--line-w);border-radius:12px;padding:22px 20px;background:#fff}
+  .sc h4{font-size:1rem;color:var(--terra-mid);margin-bottom:12px}
+  .sc ul{list-style:none;display:grid;gap:9px}
+  .sc ul li{display:flex;gap:9px;font-size:.89rem;color:var(--text)}
+  .sc ul li::before{content:"✓";color:var(--terra-mid);font-weight:700;flex:none}
+
+  /* FASES */
+  .phase{display:flex;gap:16px;align-items:flex-start;padding:16px 0;border-bottom:1px solid var(--line)}
+  .phase:last-child{border-bottom:none}
+  .phase .when{flex:none;width:96px;font-size:.78rem;font-weight:700;text-transform:uppercase;letter-spacing:.8px;color:var(--terra-mid);padding-top:2px}
+  .phase h4{font-size:.98rem;color:var(--ink);margin-bottom:4px}
+  .phase p{font-size:.89rem;color:var(--text)}
+
+  /* DECISÕES */
+  .dec{background:#fff;border:1px solid var(--line);border-radius:11px;padding:18px 20px;display:flex;gap:13px;align-items:flex-start}
+  .dec .q{flex:none;font-size:1.1rem}
+  .dec h4{font-size:.95rem;color:var(--ink);margin-bottom:4px}
+  .dec p{font-size:.86rem;color:var(--text)}
+
+  .steps{display:grid;gap:12px;margin-top:16px}
+  .step{display:flex;gap:14px;align-items:flex-start}
+  .step .b{flex:none;width:26px;height:26px;border-radius:50%;background:var(--terra-mid);color:#fff;display:grid;place-items:center;font-size:.8rem;font-weight:700}
+  .step p{font-size:.95rem;color:var(--text)}
+  .step p b{color:var(--ink)}
+
+  .cta{text-align:center;padding:46px 20px;background:var(--sand);border-top:1px solid var(--line)}
+  .cta h2{font-size:1.55rem;margin-bottom:6px}
+  .cta p{color:var(--muted);max-width:520px;margin:0 auto}
+
+  footer{padding:26px clamp(22px,5vw,60px) 34px;text-align:center;color:var(--muted);font-size:.83rem;background:var(--bg);border-top:1px solid var(--line)}
+  footer b{color:var(--ink)}
+
+  @media(max-width:760px){
+    .g3,.g4{grid-template-columns:1fr 1fr}
+  }
+  @media(max-width:600px){
+    .g2,.g3,.g4{grid-template-columns:1fr}
+    .sheet{margin:0;border-radius:0;border:none}
+    .chain{flex-direction:column}.chain .arw{transform:rotate(90deg)}
+    .phase{flex-direction:column;gap:4px}.phase .when{width:auto}
+  }
+</style>
+</head>
+<body>
+<div class="sheet">
+
+  <!-- CAPA -->
+  <header class="hero">
+    <div class="kicker">Plano de Aquisição · Agosto de 2026</div>
+    <h1>Tapetes Júnior</h1>
+    <p class="subtitle">Uma operação de tráfego desenhada para captar <b>quem revende</b> — o seller de marketplace, o lojista e o personalizador. Não o consumidor final.</p>
+    <div class="meta-row">
+      <span class="pill">Para: <b>Tapetes Júnior</b></span>
+      <span class="pill">Itajaí · SC</span>
+      <span class="pill">Canal: <b>Meta Ads</b></span>
+      <span class="pill">Objetivo: <b>Captação B2B</b></span>
+    </div>
+    <div class="weave"></div>
+  </header>
+
+  <div class="pad">
+
+  <!-- O QUE ESTUDAMOS -->
+  <section>
+    <div class="eyebrow">Ponto de partida</div>
+    <h2>Antes de propor, olhamos a operação de vocês</h2>
+    <p class="lead">A Tapetes Júnior não é uma marca que precisa se provar. É uma fábrica com estrutura, história e capacidade instalada — e é exatamente isso que o revendedor procura num fornecedor.</p>
+    <div class="g4">
+      <div class="fact"><div class="n">32 anos</div><div class="l">de mercado, começando com retalho de carpete trazido de São Paulo</div></div>
+      <div class="fact"><div class="n">+10.000 m²</div><div class="l">de parque fabril em Itajaí, Santa Catarina</div></div>
+      <div class="fact"><div class="n">7 linhas</div><div class="l">cama, sala, banho, cozinha, kids, pets e avulso</div></div>
+      <div class="fact"><div class="n">Produção própria</div><div class="l">sem intermediário entre a máquina e o cliente</div></div>
+    </div>
+    <div class="callout">
+      <h3>Esses números não são institucionais. São argumento de venda.</h3>
+      <p>Para o consumidor final, "32 anos e 10 mil m²" é uma frase bonita. Para quem vai revender, é a resposta para a única pergunta que importa: <b>"esse fornecedor aguenta o meu pedido e não vai me deixar na mão?"</b> Toda a comunicação B2B nasce daí.</p>
+    </div>
+  </section>
+
+  <!-- A VIRADA DE CHAVE -->
+  <section>
+    <div class="eyebrow">O conceito central</div>
+    <h2>Vender para quem revende é outro negócio</h2>
+    <p class="lead">Hoje toda a comunicação de vocês — site, Instagram, catálogo — fala com a pessoa que vai colocar o tapete na própria casa. O público que vocês querem captar está um degrau antes na cadeia, e ele <b>não se reconhece</b> em nada disso.</p>
+    <div class="concept">
+      <div class="quote">O alvo não é quem usa o tapete. É quem transforma o tapete em negócio.</div>
+      <div class="chain">
+        <div class="node"><b>Fábrica</b>Tapetes Júnior</div>
+        <span class="arw">→</span>
+        <div class="node target"><b>Revendedor</b>seller, lojista, personalizador<small>◀ é aqui</small></div>
+        <span class="arw">→</span>
+        <div class="node"><b>Consumidor final</b>quem leva pra casa</div>
+      </div>
+      <p>São dois negócios com lógicas opostas. O consumidor final compra <b>uma peça, por impulso, olhando a estampa</b>. O revendedor compra <b>volume, por planilha, olhando margem, prazo e estoque</b>. Mesmo produto, comprador completamente diferente — e por isso, campanha, criativo e página de destino separados.</p>
+    </div>
+  </section>
+
+  <!-- PERFIS -->
+  <section>
+    <div class="eyebrow">Quem exatamente queremos atrair</div>
+    <h2>Os quatro perfis do meio da cadeia</h2>
+    <p class="lead">"Revendedor" é vago demais para virar campanha. Na prática, são quatro pessoas diferentes — cada uma com uma dor própria, que vira um criativo próprio:</p>
+    <div class="g2">
+      <div class="persona">
+        <div class="tag">Perfil 01</div>
+        <h4>O seller de marketplace</h4>
+        <p>Vende na Shopee, Mercado Livre, Shein, TikTok Shop. Já tem operação rodando, já sabe anunciar, já entende de margem. Está sempre caçando produto de bom giro e fornecedor que não trave.</p>
+        <div class="pain"><b>Dor:</b> fornecedor que fica sem estoque no meio da campanha, atrasa e derruba a reputação da loja dele.</div>
+      </div>
+      <div class="persona">
+        <div class="tag">Perfil 02</div>
+        <h4>O personalizador</h4>
+        <p>Compra a peça lisa e aplica a estampa: tapete gamer, tapete de time, tapete de bar, tapete de meme. Não quer produto pronto — quer <b>base de qualidade</b> para imprimir em cima.</p>
+        <div class="pain"><b>Dor:</b> base que não segura a estampa, desbota na lavagem ou vem com variação de cor entre lotes.</div>
+      </div>
+      <div class="persona">
+        <div class="tag">Perfil 03</div>
+        <h4>O lojista físico</h4>
+        <p>Loja de cama, mesa e banho, magazine de bairro, loja de utilidades. Compra reposição recorrente e vive de variedade e giro na prateleira.</p>
+        <div class="pain"><b>Dor:</b> mix limitado, pedido mínimo alto demais e representante que some depois da primeira venda.</div>
+      </div>
+      <div class="persona">
+        <div class="tag">Perfil 04</div>
+        <h4>O dono de loja de nicho</h4>
+        <p>Loja de games, pet shop, loja de decoração. Quer produto com a cara do nicho dele — e, em muitos casos, com marca própria.</p>
+        <div class="pain"><b>Dor:</b> não encontra fábrica disposta a produzir para o volume dele nem a personalizar o produto.</div>
+      </div>
+    </div>
+    <div class="callout">
+      <h3>O que os quatro têm em comum</h3>
+      <p>Nenhum deles compra tapete. Todos compram <b>previsibilidade</b>: preço que fecha a conta, prazo que ele pode prometer ao cliente dele e estoque que não acaba. É esse o produto que a campanha vende.</p>
+    </div>
+  </section>
+
+  <!-- DIAGNÓSTICO -->
+  <section>
+    <div class="eyebrow">Diagnóstico externo</div>
+    <h2>Por que esse cliente não chega hoje</h2>
+    <p class="lead">Olhando de fora, como um revendedor olharia: existe demanda, existe fábrica — mas não existe caminho entre os dois.</p>
+    <div class="g2">
+      <div class="col atual">
+        <h4>🔴 Panorama atual</h4>
+        <ul>
+          <li>Site e Instagram falam 100% com consumidor final</li>
+          <li>Nenhuma porta de entrada visível para revenda ou atacado</li>
+          <li>Sem página, formulário ou catálogo com condição de revendedor</li>
+          <li>Pedido mínimo e condição comercial não aparecem em lugar nenhum</li>
+          <li>A capacidade produtiva — o maior ativo — não é comunicada</li>
+        </ul>
+      </div>
+      <div class="col ideal">
+        <h4>🟢 Panorama ideal</h4>
+        <ul>
+          <li>Uma frente de comunicação exclusiva para quem revende</li>
+          <li>Página de revenda separada, com condição comercial clara</li>
+          <li>Cadastro que qualifica: o que vende, onde vende, quanto vende</li>
+          <li>Fábrica como prova visual de capacidade e confiança</li>
+          <li>Fluxo previsível de novos revendedores todo mês</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- O ERRO -->
+  <section>
+    <div class="eyebrow">O erro que queima verba</div>
+    <h2>Anúncio de tapete atrai quem quer um tapete</h2>
+    <p class="lead">Se subirmos um anúncio bonito de tapete no Meta, ele vai performar — e vai trazer <b>consumidor final</b>. É o público mais fácil, mais barato e mais numeroso da internet. E é exatamente o público errado para esse objetivo.</p>
+    <div class="g2">
+      <div class="card bad">
+        <h4>🚧 Campanha genérica de produto</h4>
+        <ul>
+          <li>Criativo mostrando o tapete decorando a sala</li>
+          <li>Atrai quem quer comprar uma peça</li>
+          <li>WhatsApp lotado de "quanto custa o tapete?"</li>
+          <li>Time comercial ocupado com pedido de uma unidade</li>
+          <li>Verba consumida por um lead que não recompra</li>
+        </ul>
+      </div>
+      <div class="card good">
+        <h4>🎯 Campanha de captação de revendedor</h4>
+        <ul>
+          <li>Criativo mostrando fábrica, margem e volume</li>
+          <li>Filtro explícito já no anúncio: <b>venda para revenda</b></li>
+          <li>Cadastro com CNPJ, canal de venda e volume mensal</li>
+          <li>Comercial falando só com quem tem operação</li>
+          <li>Verba investida em um cliente que compra todo mês</li>
+        </ul>
+      </div>
+    </div>
+    <div class="callout">
+      <h3>A meta não é o lead mais barato. É o lead que recompra.</h3>
+      <p>Um revendedor ativado vale dezenas de consumidores finais, porque ele volta — e traz o volume dele junto. É por isso que a campanha pode (e deve) pagar mais caro por esse lead: o retorno não está no primeiro pedido, está no décimo.</p>
+    </div>
+  </section>
+
+  <!-- ESTRATÉGIA DE PÚBLICO -->
+  <section>
+    <div class="eyebrow">Estratégia no Meta Ads</div>
+    <h2>Como encontrar essa pessoa dentro do Meta</h2>
+    <p class="lead">Não existe um botão "seller da Shopee" na segmentação. Esse público se encontra por camadas — e principalmente pelo criativo, que é o verdadeiro filtro na plataforma hoje.</p>
+
+    <div class="layer">
+      <div class="num">1</div>
+      <div class="body">
+        <h4>Base própria — o público mais valioso que já existe</h4>
+        <p>Antes de qualquer público novo: subir a lista de <b>clientes de revenda que vocês já atendem</b> e gerar públicos semelhantes a partir dela. O Meta encontra gente parecida com quem já compra de vocês — é o público de maior taxa de acerto e o mais barato de ativar.</p>
+        <div class="ex"><b>Também entra aqui:</b> quem já interagiu com o Instagram, quem baixou o catálogo e a base de contatos do comercial.</div>
+      </div>
+    </div>
+
+    <div class="layer">
+      <div class="num">2</div>
+      <div class="body">
+        <h4>Camada de comportamento empreendedor</h4>
+        <p>Não segmentamos por "gosta de tapete" — segmentamos por <b>quem toca um negócio</b>. O Meta identifica administradores de página, pessoas com comportamento de compra em atacado e público de ferramentas de e-commerce.</p>
+        <div class="ex"><b>Territórios:</b> e-commerce e marketplaces · empreendedorismo e pequenos negócios · sistemas de gestão e emissão de nota · sublimação, DTF e personalização · lojas virtuais.</div>
+      </div>
+    </div>
+
+    <div class="layer">
+      <div class="num">3</div>
+      <div class="body">
+        <h4>Público amplo com criativo qualificador</h4>
+        <p>A estrutura mais eficiente do Meta hoje é abrir o público e deixar o algoritmo achar. Isso só funciona quando o <b>anúncio faz a triagem</b>: se o primeiro segundo do vídeo diz "para quem revende", o consumidor final não clica — e o algoritmo aprende rápido quem é o certo.</p>
+        <div class="ex"><b>Regra:</b> o filtro mora no criativo, não na segmentação. Sem essa disciplina, o público amplo enche a base de consumidor final.</div>
+      </div>
+    </div>
+
+    <div class="layer">
+      <div class="num">4</div>
+      <div class="body">
+        <h4>Remarketing de fundo de funil</h4>
+        <p>Quem viu a página de revenda, começou o cadastro e não terminou, ou assistiu mais de metade do vídeo da fábrica. Esse é o público que recebe a oferta de entrada — a condição para o <b>primeiro pedido</b>.</p>
+        <div class="ex"><b>Objetivo:</b> tirar o revendedor da dúvida e colocar ele no primeiro pedido, que é onde o relacionamento começa de verdade.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CRIATIVOS -->
+  <section>
+    <div class="eyebrow">O que precisa ser dito</div>
+    <h2>Criativos que falam com revendedor</h2>
+    <p class="lead">Esse público ignora foto de ambiente decorado. Ele responde a prova de capacidade e a conta fechando. Cinco linhas criativas para testar desde o início:</p>
+    <div class="g3">
+      <div class="cr">
+        <div class="ic">🏭</div>
+        <h4>A fábrica rodando</h4>
+        <p>Vídeo dentro dos 10.000 m², máquinas em operação, estoque empilhado. É o ativo mais forte que vocês têm e ninguém está vendo.</p>
+        <div class="hook">"Você não compra de atravessador. Compra daqui."</div>
+      </div>
+      <div class="cr">
+        <div class="ic">📊</div>
+        <h4>A conta na tela</h4>
+        <p>Quanto o revendedor paga, por quanto ele vende, quanto sobra. Margem explícita — é a linguagem nativa de quem revende.</p>
+        <div class="hook">"Compra por X, vende por Y. A conta é essa."</div>
+      </div>
+      <div class="cr">
+        <div class="ic">🎨</div>
+        <h4>Peça lisa vs. peça estampada</h4>
+        <p>O tapete cru de um lado, o produto final do personalizador do outro. Fala diretamente com quem só quer a base.</p>
+        <div class="hook">"Você põe a estampa. A gente entrega a base."</div>
+      </div>
+      <div class="cr">
+        <div class="ic">📦</div>
+        <h4>Prova de estoque e prazo</h4>
+        <p>Volume disponível, tempo de produção, expedição saindo. Ataca o medo número um de quem revende.</p>
+        <div class="hook">"Seu pedido não vai travar."</div>
+      </div>
+      <div class="cr">
+        <div class="ic">🗣️</div>
+        <h4>Revendedor real falando</h4>
+        <p>Um cliente atual contando quanto vende por mês com o produto de vocês. Prova social entre pares, o formato que mais converte em B2B.</p>
+        <div class="hook">"Comecei com um pedido. Hoje é minha linha principal."</div>
+      </div>
+      <div class="cr">
+        <div class="ic">⏳</div>
+        <h4>Oferta de entrada</h4>
+        <p>Uma condição de primeira compra que reduz o risco de testar: kit sortido, pedido mínimo reduzido ou frete na primeira caixa.</p>
+        <div class="hook">"Testa com pouco. Escala depois."</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FUNIL -->
+  <section>
+    <div class="eyebrow">O caminho completo</div>
+    <h2>Do anúncio ao segundo pedido</h2>
+    <p class="lead">O revendedor não fecha no clique. O papel do tráfego é entregar o cadastro certo para o comercial — e o desenho do funil é o que separa lead bom de curioso.</p>
+    <div class="funnel">
+      <div class="fstep"><span class="b">1</span><div><h4>Anúncio com filtro explícito</h4><p>A primeira linha já diz que é venda para revenda. Consumidor final se autoexclui antes de custar clique.</p></div></div>
+      <div class="fstep"><span class="b">2</span><div><h4>Página exclusiva de revenda</h4><p>Separada do site de varejo. Fábrica, linhas disponíveis, condição comercial e pedido mínimo — tudo às claras.</p></div></div>
+      <div class="fstep"><span class="b">3</span><div><h4>A tabela de preço como isca</h4><p>Para ver a condição de atacado, ele preenche o cadastro. O preço é o que ele quer — e é o filtro natural: consumidor final não preenche CNPJ.</p></div></div>
+      <div class="fstep"><span class="b">4</span><div><h4>Cadastro que qualifica</h4><p>O que já vende, em qual canal, qual volume mensal. O comercial recebe o lead já sabendo com quem está falando e por onde começar.</p></div></div>
+      <div class="fstep"><span class="b">5</span><div><h4>Primeiro pedido com risco baixo</h4><p>Uma oferta de entrada que tira o medo de testar um fornecedor novo. O objetivo aqui não é margem — é abrir a conta.</p></div></div>
+      <div class="fstep"><span class="b">6</span><div><h4>Recompra — onde o lucro realmente aparece</h4><p>Revendedor satisfeito volta sozinho. A partir daqui, cada real investido na captação se paga muitas vezes.</p></div></div>
+    </div>
+  </section>
+
+  <!-- MÉTRICAS -->
+  <section>
+    <div class="eyebrow">Como medir</div>
+    <h2>A métrica certa não é o custo por lead</h2>
+    <p class="lead">Medir essa operação por custo por lead leva à decisão errada — vai parecer que a campanha de consumidor final é melhor, quando ela só é mais barata. O que importa é o que acontece depois do cadastro:</p>
+    <div class="mwrap">
+      <table class="mtable">
+        <thead><tr><th>Indicador</th><th>O que responde</th></tr></thead>
+        <tbody>
+          <tr><td>Custo por cadastro qualificado</td><td>Quanto custa trazer alguém que realmente tem operação de venda — não o cadastro bruto.</td></tr>
+          <tr><td>Taxa de qualificação</td><td>De cada 10 cadastros, quantos são revendedor de verdade. É o termômetro de se o criativo está filtrando bem.</td></tr>
+          <tr><td>Custo por revendedor ativado</td><td>Quanto custa fazer um novo cliente colocar o <b>primeiro pedido</b>. Esta é a métrica principal da operação.</td></tr>
+          <tr><td>Taxa de recompra</td><td>Quantos voltam para o segundo pedido. É o que define quanto vale a pena pagar na captação.</td></tr>
+          <tr><td>Valor por revendedor</td><td>Quanto um revendedor compra ao longo do tempo. Define o teto real de investimento em mídia.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="callout">
+      <h3>É esse número que destrava a verba.</h3>
+      <p>No momento em que ficar claro que um revendedor ativado compra <b>N vezes</b> ao longo do ano, o custo de captação deixa de ser despesa e vira investimento com retorno calculável. Toda a leitura da operação passa a ser feita por aí.</p>
+    </div>
+  </section>
+
+  <!-- ESCOPO -->
+  <section>
+    <div class="eyebrow">O que está incluso</div>
+    <h2>Escopo de trabalho</h2>
+    <div class="g3">
+      <div class="sc">
+        <h4>Estratégia e Mídia</h4>
+        <ul>
+          <li>Estrutura de campanhas no Meta Ads dedicada ao público B2B</li>
+          <li>Separação total das campanhas de varejo</li>
+          <li>Construção dos públicos por camada</li>
+          <li>Execução e otimização contínua</li>
+          <li>Testes de criativo e oferta</li>
+        </ul>
+      </div>
+      <div class="sc">
+        <h4>Conversão</h4>
+        <ul>
+          <li>Direção da página de revenda</li>
+          <li>Desenho do formulário de qualificação</li>
+          <li>Roteiros e direção dos criativos</li>
+          <li>Rastreamento e pixel configurados</li>
+        </ul>
+      </div>
+      <div class="sc">
+        <h4>Leitura e Dados</h4>
+        <ul>
+          <li>Dashboard de acompanhamento</li>
+          <li>Base de leads organizada para o comercial</li>
+          <li>Relatório periódico de performance</li>
+          <li>Leitura por revendedor ativado, não só por lead</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- FASES -->
+  <section>
+    <div class="eyebrow">Cronograma</div>
+    <h2>Os primeiros 90 dias</h2>
+    <div class="phase">
+      <div class="when">Semanas 1–2</div>
+      <div><h4>Fundação</h4><p>Acessos, rastreamento, definição da condição comercial de revenda, página de captação no ar e gravação do material de fábrica.</p></div>
+    </div>
+    <div class="phase">
+      <div class="when">Semanas 3–6</div>
+      <div><h4>Validação</h4><p>Subida das campanhas, teste das linhas criativas e dos quatro perfis. Objetivo desta fase: descobrir qual perfil responde melhor e a que custo.</p></div>
+    </div>
+    <div class="phase">
+      <div class="when">Semanas 7–10</div>
+      <div><h4>Otimização</h4><p>Concentração de verba no que provou funcionar, ajuste do formulário conforme o feedback do comercial e ativação do remarketing de fundo de funil.</p></div>
+    </div>
+    <div class="phase">
+      <div class="when">Semanas 11–13</div>
+      <div><h4>Escala</h4><p>Ampliação de verba com custo por revendedor ativado já conhecido e primeira leitura de recompra para calibrar o teto de investimento.</p></div>
+    </div>
+  </section>
+
+  <!-- DECISÕES -->
+  <section>
+    <div class="eyebrow">Pré-requisitos</div>
+    <h2>O que precisa ser definido junto com vocês</h2>
+    <p class="lead">O tráfego entrega a demanda. Mas quatro decisões são do negócio, e elas determinam se a operação escala ou trava — vale alinhar antes da primeira campanha subir:</p>
+    <div class="g2">
+      <div class="dec"><span class="q">⚖️</span><div><h4>Política de canal</h4><p>Se a fábrica vende direto ao consumidor final, ela concorre com o próprio revendedor. É preciso definir o que separa os dois — linha, preço ou território — e comunicar isso com clareza.</p></div></div>
+      <div class="dec"><span class="q">💰</span><div><h4>Condição comercial</h4><p>Pedido mínimo, tabela por faixa de volume e prazo de pagamento definidos. Sem isso, o anúncio não tem o que prometer e o lead esfria na resposta.</p></div></div>
+      <div class="dec"><span class="q">⏱️</span><div><h4>Quem atende e em quanto tempo</h4><p>Lead B2B esfria em horas. Precisa haver alguém responsável por esse cadastro, com resposta rápida — este é o ponto que mais derruba operações como esta.</p></div></div>
+      <div class="dec"><span class="q">📦</span><div><h4>Capacidade e mix de revenda</h4><p>Quais linhas entram na oferta de revenda, qual o volume que a fábrica sustenta e se há espaço para peça lisa destinada a personalização.</p></div></div>
+    </div>
+  </section>
+
+  <!-- PRÓXIMOS PASSOS -->
+  <section>
+    <div class="eyebrow">Como começamos</div>
+    <h2>Próximos passos</h2>
+    <div class="steps">
+      <div class="step"><span class="b">1</span><p><b>Alinhamento das decisões comerciais</b> — política de canal, pedido mínimo e tabela de revenda.</p></div>
+      <div class="step"><span class="b">2</span><p><b>Definição de meta e verba</b> — quantos revendedores novos por mês e qual investimento sustenta esse número.</p></div>
+      <div class="step"><span class="b">3</span><p><b>Setup</b> — acessos, rastreamento, página de revenda e captação do material de fábrica.</p></div>
+      <div class="step"><span class="b">4</span><p><b>Subida das campanhas</b> e início do ciclo de otimização com leitura semanal.</p></div>
+    </div>
+  </section>
+
+  </div>
+
+  <div class="cta">
+    <h2>Vamos abrir esse canal?</h2>
+    <p>A fábrica, a capacidade e o produto já existem. O que falta é a porta de entrada para quem quer revender — e é exatamente isso que este plano constrói.</p>
+  </div>
+
+  <footer>
+    <p><b>Plano de Aquisição B2B</b> · Tapetes Júnior · Agosto de 2026</p>
+    <p style="margin-top:6px">Documento de trabalho — investimento e metas a definir em conjunto</p>
+  </footer>
+
+</div>
+</body>
+</html>
